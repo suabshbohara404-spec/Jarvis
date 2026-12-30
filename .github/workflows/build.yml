@@ -1,4 +1,4 @@
-name: Build APK
+1name: Build APK
 on:
   workflow_dispatch:
 jobs:
@@ -25,4 +25,3 @@ jobs:
         with:
           name: jarvis-apk
           path: bin/*.apk
- > build.log 2>&1 || { tail -n 60 build.log; exit 1; }
