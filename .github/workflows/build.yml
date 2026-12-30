@@ -25,3 +25,4 @@ jobs:
         with:
           name: jarvis-apk
           path: bin/*.apk
+ > build.log 2>&1 || { tail -n 60 build.log; exit 1; }
