@@ -5,7 +5,7 @@ package.domain = org.subash
 source.dir = frontend
 source.include_exts = py,png,jpg,kv
 version = 0.1
-requirements = python3,kivy
+requirements = python3==3.11.5,hostpython3==3.11.5,kivy==2.3.0
 orientation = portrait
 fullscreen = 0
 android.archs = arm64-v8a
